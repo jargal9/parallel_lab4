@@ -1,0 +1,16 @@
+{
+  "name": "distributed-chat",
+  "version": "1.0.0",
+  "description": "Lab 4 - Distributed System with Load Balancing & Fault Tolerance",
+  "main": "serverA.js",
+  "scripts": {
+    "start-a": "node serverA.js",
+    "start-b": "node serverB.js",
+    "start-proxy": "node proxy.js"
+  },
+  "dependencies": {
+    "http-proxy": "^1.18.1",
+    "socket.io": "^4.7.2",
+    "socket.io-client": "^4.7.2"
+  }
+}
